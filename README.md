@@ -19,7 +19,7 @@ A typical expired domain list is a pending delete file or a single auction feed.
 
 - **Every stage, not only pending delete.** Expired, Redemption and Pending Delete, each one filter away.
 - **Newly Expired.** Names that entered the expired stage within roughly the past 72 hours, weeks before they reach pending delete lists.
-- **1,100+ gTLDs.** `.com`, `.net`, `.org`, `.info`, `.xyz` and new gTLDs. ccTLDs are not included because country registries do not publish standardized redemption and pending delete states.
+- **1,100+ gTLDs.** `.com`, `.net`, `.org`, `.info`, `.xyz` and new gTLDs.
 - **Pre-drop signals.** Domain age, current stage, registration date and the number of TLDs sharing the name, to judge value before you bid or backorder.
 - **No registrant PII.** Focused on technical domain data, GDPR-friendly.
 - **Rich access options.** Four different ways to access expired domains, built for a range of workflows.
@@ -95,7 +95,7 @@ Integrates expired domain data into your workflows: the same search with the ful
 
 ## Sample data
 
-[`examples/com-sample.txt`](examples/com-sample.txt) holds 20 random .com expired domains with letters only, one domain per line. Each is under 10 characters and was registered 20+ years ago (10+ when too few qualify). It is updated here once a day. Each update is a snapshot from the moment it was published, so a domain may have been renewed, restored or dropped since.
+[`examples/com-sample.txt`](examples/com-sample.txt) holds 20 random .com expired domains with letters only, one domain per line. Each is under 10 characters and was registered 20+ years ago (10+ when too few qualify). It is updated here once a day. Each update is a snapshot from the moment it was published.
 
 ## Related
 

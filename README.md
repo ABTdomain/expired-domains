@@ -95,7 +95,7 @@ Integrates expired domain data into your workflows: the same search with the ful
 
 ## Sample data
 
-[`examples/com-sample.txt`](examples/com-sample.txt) holds 20 random .com expired domains with letters only, one domain per line. Each is under 10 characters and was registered 20+ years ago (10+ when too few qualify). It is updated here once a day. Each update is a snapshot from the moment it was published.
+[`examples/com-sample.txt`](examples/com-sample.txt) holds 20 random .com expired domains with letters only, one domain per line. Each is under 10 characters and was registered 20+ years ago (10+ when too few qualify). It is a snapshot from the moment it was published.
 
 ## Related
 
